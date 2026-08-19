@@ -359,12 +359,6 @@ body{
   min-height:33px;
 }
 
-.product-stock{
-  font-size:11px;
-  color:var(--muted);
-  margin:6px 0 8px;
-}
-
 .product-price{
   font-size:13px;
   font-weight:800;
@@ -681,7 +675,6 @@ body{
 
 <header class="site-header">
   <div class="header-inner">
-
     <a href="#" class="brand" aria-label="ludi_kvit">
       <span class="brand-main">ludi_kvit</span>
       <span class="brand-sub">квіти • розсада • сорти</span>
@@ -691,16 +684,12 @@ body{
       <i data-lucide="shopping-bag" style="width:21px;height:21px"></i>
       <span id="cart-badge" class="cart-badge hidden">0</span>
     </button>
-
   </div>
 </header>
 
 <div class="editorial-wrap">
-
   <section class="hero">
-
     <div class="hero-copy">
-
       <div class="hero-kicker">
         Сезон 2026
       </div>
@@ -716,37 +705,27 @@ body{
           Переглянути сорти ↓
         </span>
       </div>
-
     </div>
 
     <div class="hero-photo">
-
       <img
         src="https://p4.wallpaperbetter.com/wallpaper/302/49/289/black-and-gray-bridge-during-nighttime-sydney-sydney-wallpaper-preview.jpg"
         alt="Квіти">
-
     </div>
-
   </section>
-
 </div>
 
 <nav class="category-section" aria-label="Категорії">
-
   <div id="cat-row" class="category-row">
 
     <button data-cat="peonies" class="category-card active">
-
       <span class="category-photo">
-
         <img
           src="https://p4.wallpaperbetter.com/wallpaper/420/151/831/flowers-buds-peony-bouquet-of-peonies-wallpaper-preview.jpg"
           alt="Півонії">
-
       </span>
 
       <span>
-
         <span class="category-name">
           Півонії
         </span>
@@ -754,27 +733,21 @@ body{
         <span class="category-meta">
           5 сортів
         </span>
-
       </span>
 
       <span class="category-arrow">
         ↗
       </span>
-
     </button>
 
     <button data-cat="chrysanthemums" class="category-card">
-
       <span class="category-photo">
-
         <img
           src="https://p4.wallpaperbetter.com/wallpaper/446/493/191/tilt-shift-photography-of-leaf-wallpaper-preview.jpg"
           alt="Хризантеми">
-
       </span>
 
       <span>
-
         <span class="category-name">
           Хризантеми
         </span>
@@ -782,27 +755,21 @@ body{
         <span class="category-meta">
           21 сорт
         </span>
-
       </span>
 
       <span class="category-arrow">
         ↗
       </span>
-
     </button>
 
     <button data-cat="seedling-sets" class="category-card">
-
       <span class="category-photo">
-
         <img
           src="https://poradnica.com.ua/wp-content/uploads/2025/02/chto-posadit-v-yanvare.jpg"
           alt="Набори розсади">
-
       </span>
 
       <span>
-
         <span class="category-name">
           Набори розсади
         </span>
@@ -810,25 +777,19 @@ body{
         <span class="category-meta">
           1 набір
         </span>
-
       </span>
 
       <span class="category-arrow">
         ↗
       </span>
-
     </button>
 
   </div>
-
 </nav>
 
 <main class="catalog-wrap" id="catalog">
-
   <div class="catalog-head">
-
     <div>
-
       <div class="catalog-eyebrow">
         Колекція
       </div>
@@ -836,25 +797,20 @@ body{
       <h2 id="section-title" class="catalog-title">
         Півонії
       </h2>
-
     </div>
 
     <span id="count-label" class="count-label"></span>
-
   </div>
 
   <div id="product-grid"></div>
-
 </main>
 
 <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
-
   <div id="cart-overlay" class="modal-overlay absolute inset-0"></div>
 
   <aside class="absolute right-0 top-0 h-full w-full max-w-md bg-[#fbf8ec] shadow-2xl flex flex-col">
 
     <div class="flex items-center justify-between p-5 border-b border-[#dfd5ca]">
-
       <h2 class="font-display text-2xl font-bold">
         Ваш кошик
       </h2>
@@ -862,7 +818,6 @@ body{
       <button id="cart-close">
         <i data-lucide="x"></i>
       </button>
-
     </div>
 
     <div
@@ -890,9 +845,7 @@ body{
       </button>
 
     </div>
-
   </aside>
-
 </div>
 
 <div id="checkout-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
@@ -918,7 +871,6 @@ body{
     <form id="order-form" class="space-y-4" novalidate>
 
       <div>
-
         <label class="block mb-1 font-semibold" for="cust-name">
           Ваше ім'я
         </label>
@@ -932,11 +884,9 @@ body{
         <p id="err-name" class="error-msg">
           Введіть ім'я (мінімум 2 літери)
         </p>
-
       </div>
 
       <div>
-
         <label class="block mb-1 font-semibold" for="cust-phone">
           Номер телефону
         </label>
@@ -951,11 +901,9 @@ body{
         <p id="err-phone" class="error-msg">
           Введіть коректний номер: +380XXXXXXXXX
         </p>
-
       </div>
 
       <div>
-
         <label class="block mb-1 font-semibold" for="cust-city">
           Місто доставки
         </label>
@@ -970,11 +918,9 @@ body{
         <p id="err-city" class="error-msg">
           Введіть місто доставки
         </p>
-
       </div>
 
       <div>
-
         <label class="block mb-1 font-semibold" for="cust-post">
           Пошта доставки
         </label>
@@ -989,11 +935,9 @@ body{
         <p id="err-post" class="error-msg">
           Введіть відділення
         </p>
-
       </div>
 
       <div>
-
         <label class="block mb-1 font-semibold" for="cust-notes">
           Коментар
         </label>
@@ -1003,7 +947,6 @@ body{
           rows="3"
           placeholder="Наприклад: потрібна доставка..."
           class="w-full border border-[#dfd5ca] bg-white rounded-xl px-3 py-3 outline-none focus:ring-2 focus:ring-[#e8a3ad]"></textarea>
-
       </div>
 
       <div
@@ -1019,9 +962,7 @@ body{
       </button>
 
     </form>
-
   </div>
-
 </div>
 
 <div
@@ -1031,7 +972,6 @@ body{
 </div>
 
 <script>
-
 (function(){
 
 const GOOGLE_SCRIPT_URL =
@@ -1253,7 +1193,6 @@ const successToast =
   document.getElementById("success-toast");
 
 function esc(v){
-
   return String(v).replace(
     /[&<>"']/g,
     c => ({
@@ -1264,13 +1203,10 @@ function esc(v){
       "'":"&#039;"
     })[c]
   );
-
 }
 
 function money(value){
-
   return value.toLocaleString("uk-UA") + " грн";
-
 }
 
 function renderProducts(){
@@ -1341,7 +1277,8 @@ function renderProducts(){
               data-size="Набір 5 шт"
               data-price="250">
 
-              <span>Набір <strong> 5 шт</span>
+              <span>Набір <strong>5 шт</strong></span>
+
               <strong>250 грн</strong>
 
             </button>
@@ -1352,7 +1289,8 @@ function renderProducts(){
               data-size="Набір 10 шт"
               data-price="500">
 
-              <span>Набір <strong> 10 шт</span>
+              <span>Набір <strong>10 шт</strong></span>
+
               <strong>500 грн</strong>
 
             </button>
@@ -1402,10 +1340,6 @@ function renderProducts(){
 
         <div class="product-name">
           ${esc(p.name)}
-        </div>
-
-        <div class="product-stock">
-          В наявності: ${esc(p.qty)}
         </div>
 
         <div class="product-price">
@@ -1500,23 +1434,14 @@ grid.addEventListener("click", e => {
     );
 
   if(existing){
-
     existing.qty++;
-
   }else{
-
     cart.push({
-
       name:name,
-
       size:size,
-
       price:price,
-
       qty:1
-
     });
-
   }
 
   updateBadge();
@@ -1604,7 +1529,6 @@ function renderCart(){
     );
 
     return;
-
   }
 
   cartItemsEl.classList.remove(
@@ -1620,7 +1544,6 @@ function renderCart(){
   );
 
   cartItemsEl.innerHTML =
-
     cart.map((item,index) => `
 
       <div
@@ -1718,21 +1641,15 @@ cartItemsEl.addEventListener(
 
       cart[index].qty++;
 
-    }
-
-    else if(direction === "-"){
+    }else if(direction === "-"){
 
       cart[index].qty--;
 
       if(cart[index].qty <= 0){
-
         cart.splice(index,1);
-
       }
 
-    }
-
-    else if(direction === "del"){
+    }else if(direction === "del"){
 
       cart.splice(index,1);
 
@@ -1809,12 +1726,14 @@ document
         <li class="flex justify-between gap-3">
 
           <span>
+
             ${esc(item.name)}
             × ${item.qty}
 
             <small style="display:block;color:#d55367">
               ${esc(item.size)}
             </small>
+
           </span>
 
           <strong>
@@ -1828,13 +1747,19 @@ document
       "</ul>" +
 
       `<div class="mt-3 pt-3 border-t border-[#dfd5ca] flex justify-between gap-3">
+
         <span>Всього товарів:</span>
+
         <strong>${totalQuantity} шт.</strong>
+
       </div>` +
 
       `<div class="order-total">
+
         <span>Разом:</span>
+
         <span>${money(total)}</span>
+
       </div>`;
 
   };
@@ -2051,7 +1976,6 @@ document
         getCartQuantity(),
 
       products:
-
         cart.map(item => ({
 
           name:item.name,
@@ -2070,11 +1994,8 @@ document
     };
 
     const url =
-
       GOOGLE_SCRIPT_URL +
-
       "?payload=" +
-
       encodeURIComponent(
         JSON.stringify(payload)
       );
@@ -2124,7 +2045,6 @@ renderProducts();
 lucide.createIcons();
 
 })();
-
 </script>
 
 </body>
