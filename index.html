@@ -463,6 +463,7 @@ body{
 
 .photo-missing{
   height:100%;
+  min-height:100px;
   display:flex;
   align-items:center;
   justify-content:center;
@@ -689,6 +690,7 @@ body{
 
 <div class="editorial-wrap">
   <section class="hero">
+
     <div class="hero-copy">
       <div class="hero-kicker">
         Сезон 2026
@@ -712,13 +714,16 @@ body{
         src="https://p4.wallpaperbetter.com/wallpaper/302/49/289/black-and-gray-bridge-during-nighttime-sydney-sydney-wallpaper-preview.jpg"
         alt="Квіти">
     </div>
+
   </section>
 </div>
 
 <nav class="category-section" aria-label="Категорії">
+
   <div id="cat-row" class="category-row">
 
     <button data-cat="peonies" class="category-card active">
+
       <span class="category-photo">
         <img
           src="https://p4.wallpaperbetter.com/wallpaper/420/151/831/flowers-buds-peony-bouquet-of-peonies-wallpaper-preview.jpg"
@@ -738,9 +743,11 @@ body{
       <span class="category-arrow">
         ↗
       </span>
+
     </button>
 
     <button data-cat="chrysanthemums" class="category-card">
+
       <span class="category-photo">
         <img
           src="https://p4.wallpaperbetter.com/wallpaper/446/493/191/tilt-shift-photography-of-leaf-wallpaper-preview.jpg"
@@ -752,17 +759,19 @@ body{
           Хризантеми
         </span>
 
-        <span class="category-meta">
-          21 сорт
+        <span class="category-meta" id="chrysanthemum-count">
+          57 сортів
         </span>
       </span>
 
       <span class="category-arrow">
         ↗
       </span>
+
     </button>
 
     <button data-cat="seedling-sets" class="category-card">
+
       <span class="category-photo">
         <img
           src="https://poradnica.com.ua/wp-content/uploads/2025/02/chto-posadit-v-yanvare.jpg"
@@ -782,13 +791,16 @@ body{
       <span class="category-arrow">
         ↗
       </span>
+
     </button>
 
   </div>
 </nav>
 
 <main class="catalog-wrap" id="catalog">
+
   <div class="catalog-head">
+
     <div>
       <div class="catalog-eyebrow">
         Колекція
@@ -800,17 +812,21 @@ body{
     </div>
 
     <span id="count-label" class="count-label"></span>
+
   </div>
 
   <div id="product-grid"></div>
+
 </main>
 
 <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+
   <div id="cart-overlay" class="modal-overlay absolute inset-0"></div>
 
   <aside class="absolute right-0 top-0 h-full w-full max-w-md bg-[#fbf8ec] shadow-2xl flex flex-col">
 
     <div class="flex items-center justify-between p-5 border-b border-[#dfd5ca]">
+
       <h2 class="font-display text-2xl font-bold">
         Ваш кошик
       </h2>
@@ -818,6 +834,7 @@ body{
       <button id="cart-close">
         <i data-lucide="x"></i>
       </button>
+
     </div>
 
     <div
@@ -845,6 +862,7 @@ body{
       </button>
 
     </div>
+
   </aside>
 </div>
 
@@ -1139,6 +1157,222 @@ const catalog = {
       name:"1225. AleXia Purple",
       qty:"3 шт",
       img:"https://www.royalvanzanten.com/wp-content/uploads/2023/01/RVZ_multiflora_Alexia-Purple_18-082673-13_bloem_preview-1200x1600.jpg"
+    },
+
+    {
+      name:"Fructa Raspberry",
+      qty:"5 шт",
+      img:"https://theplantbroker.com.au/cdn/shop/files/ChrysanthemumMilkshakeRaspberry.jpg?v=1745021498&width=990"
+    },
+
+    {
+      name:"Avalon Cream",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/files/Products/Product_images_40107/0980b6.jpg"
+    },
+
+    {
+      name:"Aduro Purple",
+      qty:"5 шт",
+      img:"https://rozsada.com.ua/pub/img/products/m/1091_1770226642.jpg?v=20200528"
+    },
+
+    {
+      name:"Jasoda Red",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/files/Products/Product_images_40122/5d208a.jpg"
+    },
+
+    {
+      name:"Branfoutain Yellow",
+      qty:"5 шт",
+      img:"https://images.prom.ua/6289319765_w1280_h640_6289319765.jpg"
+    },
+
+    {
+      name:"Latina Violet",
+      qty:"5 шт",
+      img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScWB6kEygIAg6BBwnlnzdPt6C1f6vvRLe44PIxJObxy5wfkMQX1fIdMmE&s=10"
+    },
+
+    {
+      name:"Aduro Violet",
+      qty:"5 шт",
+      img:"https://images.prom.ua/5355148453_w300_h300_hrizantema-multiflora-aduro.jpg"
+    },
+
+    {
+      name:"Jade Green",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/cache/Products/Product_images_45074/7eae60_w508.jpg"
+    },
+
+    {
+      name:"Ксения",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/cache/Products/Product_images_40912/a8c390_w508.jpg"
+    },
+
+    {
+      name:"Jacoda Purple",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/files/Products/Product_images_40121/7e8cdb.jpg"
+    },
+
+    {
+      name:"Burma Yellow",
+      qty:"5 шт",
+      img:"https://rozsada.com.ua/pub/img/products/m/413_1623828960.jpg?v=20200528"
+    },
+
+    {
+      name:"Diva Jaune",
+      qty:"5 шт",
+      img:"https://www.vitroflora.pl/img/produkty/rosliny/_big/chryzantemy_daybreak_21240_1.jpg"
+    },
+
+    {
+      name:"Burma White",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/files/Products/Product_images_47679/814cce.jpg"
+    },
+
+    {
+      name:"Burma Rose",
+      qty:"5 шт",
+      img:"https://cdn.pixabay.com/photo/2022/12/07/14/30/chrysanthemum-7641350_640.jpg"
+    },
+
+    {
+      name:"Diva Blanche",
+      qty:"5 шт",
+      img:"https://botsad.by/wp-content/uploads/2018/11/Chrysanthemum_Belyi_Shar_3.jpg"
+    },
+
+    {
+      name:"Diva Rose",
+      qty:"5 шт",
+      img:"https://img3.procvetok.com/crop/w500h500/f7/b2/f7b2b8a0ea4b15c50d2fa4dc15900570.jpg"
+    },
+
+    {
+      name:"Loya Ivory",
+      qty:"5 шт",
+      img:"https://www.vitroflora.pl/img/produkty/rosliny/_346X346c23,24,274,274,320s2/chryzantemy_doniczkowe-drobnokwiatowe-jesienne-pozne_21698_1.jpg"
+    },
+
+    {
+      name:"Рефлекс",
+      qty:"5 шт",
+      img:"https://images.prom.ua/6163409472_sadzhantsi-hrizantemi-velikokvitkovoyi.jpg"
+    },
+
+    {
+      name:"Ditto Dark Orange",
+      qty:"5 шт",
+      img:"https://rozsada.com.ua/pub/img/products/m/1060_1715241540.jpg?v=20200528"
+    },
+
+    {
+      name:"Ditto Yellow",
+      qty:"5 шт",
+      img:"https://agrozoolend.com.ua/files/products/znimok-ekrana_30-5-2026_141828_dobrodar.ua.800x800.jpg"
+    },
+
+    {
+      name:"Ditto Dark Pink",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/files/Products/Product_images_45214/cbb1e9.jpg"
+    },
+
+    {
+      name:"Ditto Pink",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/files/Products/Product_images_45333/4996dd.jpg"
+    },
+
+    {
+      name:"Branfoutain Salmon",
+      qty:"5 шт",
+      img:"https://images.prom.ua/6745183501_w1280_h640_6745183501.jpg"
+    },
+
+    {
+      name:"Houma Orange",
+      qty:"5 шт",
+      img:"https://img3.procvetok.com/42/98/4298dcee479d5a468cae2e1c63ce3f68.png"
+    },
+
+    {
+      name:"Staviski Purple",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/files/Products/Product_images_42708/0d9440.jpeg"
+    },
+
+    {
+      name:"Staviski Yellow",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/files/Products/Product_images_40781/cd671f.jpg"
+    },
+
+    {
+      name:"Staviski White",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/files/Products/Product_images_40132/d94331.jpg"
+    },
+
+    {
+      name:"Staviski Red",
+      qty:"5 шт",
+      img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpvGiPYVPh7lxingYlqLy6n9VdC_Nb9XWnt_Kj5S2PDIgqlqLF4ZruIFY&s=10"
+    },
+
+    {
+      name:"Астроид",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/files/Products/Product_images_40902/b70de5.jpg"
+    },
+
+    {
+      name:"Сальто Віолет",
+      qty:"5 шт",
+      img:"https://megasad.net/images/15/khrizantema_salto_volet_salto_violet_zakritiy_korn_r9-90619893620411.jpg"
+    },
+
+    {
+      name:"Конако Голд",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/files/Products/Product_images_40116/827ab4.jpg"
+    },
+
+    {
+      name:"Лівері Пінк",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/files/Products/Product_images_47390/ec5228.jpg"
+    },
+
+    {
+      name:"Дітто Пінк",
+      qty:"5 шт",
+      img:"https://dobrodar.ua/uploads/files/Products/Product_images_45333/4996dd.jpg"
+    },
+
+    {
+      name:"Прайд Пінк",
+      qty:"5 шт",
+      img:"https://images.prom.ua/4572044438_w640_h640_4572044438.jpg"
+    },
+
+    {
+      name:"Латина",
+      qty:"5 шт",
+      img:"https://cvetochki-tomsk.ru/images/detailed/15/buket-iz-9-odnogolovyh-hrizantem-lamira-v-oformlenii__5_.jpg"
+    },
+
+    {
+      name:"Фрукта",
+      qty:"5 шт",
+      img:"https://dacha-mart.com.ua/image/cache/catalog/inzhir/1650402039_2-vsegda-pomnim-com-p-salmon-khrizantema-foto-2-400x400.jpg"
     }
 
   ],
@@ -1239,11 +1473,9 @@ function renderProducts(){
       "single-product-wrap";
 
     wrapper.innerHTML = `
-
       <article class="single-product-card">
 
         <div class="product-img">
-
           ${
             p.img
             ?
@@ -1256,7 +1488,6 @@ function renderProducts(){
               Фото набору буде додано
             </div>`
           }
-
         </div>
 
         <div class="product-info">
@@ -1277,9 +1508,14 @@ function renderProducts(){
               data-size="Набір 5 шт"
               data-price="250">
 
-              <span>Набір <strong>5 шт</strong></span>
+              <span>
+                Набір
+                <strong>5 шт</strong>
+              </span>
 
-              <strong>250 грн</strong>
+              <strong>
+                250 грн
+              </strong>
 
             </button>
 
@@ -1289,9 +1525,14 @@ function renderProducts(){
               data-size="Набір 10 шт"
               data-price="500">
 
-              <span>Набір <strong>10 шт</strong></span>
+              <span>
+                Набір
+                <strong>10 шт</strong>
+              </span>
 
-              <strong>500 грн</strong>
+              <strong>
+                500 грн
+              </strong>
 
             </button>
 
@@ -1300,7 +1541,6 @@ function renderProducts(){
         </div>
 
       </article>
-
     `;
 
     grid.appendChild(wrapper);
@@ -1354,7 +1594,8 @@ function renderProducts(){
             data-size="Середній"
             data-price="150">
 
-            Середній <strong>150 грн</strong>
+            Середній
+            <strong>150 грн</strong>
 
           </button>
 
@@ -1364,14 +1605,14 @@ function renderProducts(){
             data-size="Великий"
             data-price="250">
 
-            Великий <strong>250 грн</strong>
+            Великий
+            <strong>250 грн</strong>
 
           </button>
 
         </div>
 
       </div>
-
     `;
 
     grid.appendChild(card);
@@ -1434,14 +1675,18 @@ grid.addEventListener("click", e => {
     );
 
   if(existing){
+
     existing.qty++;
+
   }else{
+
     cart.push({
       name:name,
       size:size,
       price:price,
       qty:1
     });
+
   }
 
   updateBadge();
@@ -1730,8 +1975,11 @@ document
             ${esc(item.name)}
             × ${item.qty}
 
-            <small style="display:block;color:#d55367">
+            <small
+              style="display:block;color:#d55367">
+
               ${esc(item.size)}
+
             </small>
 
           </span>
@@ -1748,17 +1996,25 @@ document
 
       `<div class="mt-3 pt-3 border-t border-[#dfd5ca] flex justify-between gap-3">
 
-        <span>Всього товарів:</span>
+        <span>
+          Всього товарів:
+        </span>
 
-        <strong>${totalQuantity} шт.</strong>
+        <strong>
+          ${totalQuantity} шт.
+        </strong>
 
       </div>` +
 
       `<div class="order-total">
 
-        <span>Разом:</span>
+        <span>
+          Разом:
+        </span>
 
-        <span>${money(total)}</span>
+        <span>
+          ${money(total)}
+        </span>
 
       </div>`;
 
