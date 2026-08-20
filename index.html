@@ -7,29 +7,28 @@
 
 <script src="https://cdn.tailwindcss.com"></script>
 
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-
-<script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap');
-
 :root{
   --paper:#f5f1df;
-  --paper-2:#fbf8ec;
+  --paper-2:#faf7eb;
+  --white:#fff;
   --ink:#251b1d;
   --muted:#756b68;
   --coral:#d55367;
-  --coral-dark:#b83f55;
-  --orange:#ef6a21;
-  --peach:#f1d9cf;
+  --orange:#e87535;
   --line:#dfd5ca;
-  --white:#fffdf7;
 }
 
-*{box-sizing:border-box}
+*{
+  box-sizing:border-box;
+}
 
-html{scroll-behavior:smooth}
+html{
+  scroll-behavior:smooth;
+}
 
 body{
   margin:0;
@@ -213,7 +212,7 @@ body{
 
 .category-row{
   display:grid;
-  grid-template-columns:repeat(3,1fr);
+  grid-template-columns:repeat(4,1fr);
   gap:12px;
 }
 
@@ -248,12 +247,14 @@ body{
   border-radius:15px;
   overflow:hidden;
   background:#eadfd5;
+  display:block;
 }
 
 .category-photo img{
   width:100%;
   height:100%;
   object-fit:cover;
+  display:block;
 }
 
 .category-name{
@@ -305,10 +306,7 @@ body{
 }
 
 .count-label{
-  font-size:12px;
-  color:var(--muted);
-  padding-bottom:8px;
-  white-space:nowrap;
+  display:none;
 }
 
 #product-grid{
@@ -359,12 +357,6 @@ body{
   min-height:33px;
 }
 
-.product-price{
-  font-size:13px;
-  font-weight:800;
-  margin-bottom:10px;
-}
-
 .price-options{
   display:grid;
   grid-template-columns:1fr 1fr;
@@ -407,6 +399,36 @@ body{
   line-height:1;
   margin:0;
   white-space:nowrap;
+}
+
+.peony-card .product-info{
+  padding:13px;
+}
+
+.peony-card .product-name{
+  min-height:0;
+  margin-bottom:10px;
+}
+
+.peony-card .price-btn{
+  width:100%;
+  min-height:48px;
+  font-size:14px;
+}
+
+.dried-card .product-info{
+  padding:13px;
+}
+
+.dried-card .product-name{
+  min-height:0;
+  margin-bottom:10px;
+}
+
+.dried-card .price-btn{
+  width:100%;
+  min-height:48px;
+  font-size:14px;
 }
 
 .single-product-wrap{
@@ -545,7 +567,11 @@ body{
   font-weight:800;
 }
 
-@media(max-width:1100px){
+@media(max-width:1200px){
+  .category-row{
+    grid-template-columns:repeat(2,1fr);
+  }
+
   #product-grid{
     grid-template-columns:repeat(4,minmax(0,1fr));
   }
@@ -690,7 +716,6 @@ body{
 
 <div class="editorial-wrap">
   <section class="hero">
-
     <div class="hero-copy">
       <div class="hero-kicker">
         Сезон 2026
@@ -714,16 +739,13 @@ body{
         src="https://p4.wallpaperbetter.com/wallpaper/302/49/289/black-and-gray-bridge-during-nighttime-sydney-sydney-wallpaper-preview.jpg"
         alt="Квіти">
     </div>
-
   </section>
 </div>
 
 <nav class="category-section" aria-label="Категорії">
-
   <div id="cat-row" class="category-row">
 
     <button data-cat="peonies" class="category-card active">
-
       <span class="category-photo">
         <img
           src="https://p4.wallpaperbetter.com/wallpaper/420/151/831/flowers-buds-peony-bouquet-of-peonies-wallpaper-preview.jpg"
@@ -731,23 +753,14 @@ body{
       </span>
 
       <span>
-        <span class="category-name">
-          Півонії
-        </span>
-
-        <span class="category-meta">
-          5 сортів
-        </span>
+        <span class="category-name">Півонії</span>
+        <span class="category-meta">5 сортів</span>
       </span>
 
-      <span class="category-arrow">
-        ↗
-      </span>
-
+      <span class="category-arrow">↗</span>
     </button>
 
     <button data-cat="chrysanthemums" class="category-card">
-
       <span class="category-photo">
         <img
           src="https://p4.wallpaperbetter.com/wallpaper/446/493/191/tilt-shift-photography-of-leaf-wallpaper-preview.jpg"
@@ -755,23 +768,14 @@ body{
       </span>
 
       <span>
-        <span class="category-name">
-          Хризантеми
-        </span>
-
-        <span class="category-meta" id="chrysanthemum-count">
-          57 сортів
-        </span>
+        <span class="category-name">Хризантеми</span>
+        <span class="category-meta">57 сортів</span>
       </span>
 
-      <span class="category-arrow">
-        ↗
-      </span>
-
+      <span class="category-arrow">↗</span>
     </button>
 
     <button data-cat="seedling-sets" class="category-card">
-
       <span class="category-photo">
         <img
           src="https://poradnica.com.ua/wp-content/uploads/2025/02/chto-posadit-v-yanvare.jpg"
@@ -779,28 +783,34 @@ body{
       </span>
 
       <span>
-        <span class="category-name">
-          Набори розсади
-        </span>
-
-        <span class="category-meta">
-          1 набір
-        </span>
+        <span class="category-name">Набори розсади</span>
+        <span class="category-meta">1 набір</span>
       </span>
 
-      <span class="category-arrow">
-        ↗
+      <span class="category-arrow">↗</span>
+    </button>
+
+    <button data-cat="dried-compositions" class="category-card">
+      <span class="category-photo">
+        <img
+          id="dried-category-image"
+          src="https://cdn.shopify.com/s/files/1/0622/7224/1818/files/DSC05536.webp?v=1713288170"
+          alt="Композиції із сухоцвітів">
       </span>
 
+      <span>
+        <span class="category-name">Композиції із сухоцвітів</span>
+        <span class="category-meta">6 композицій</span>
+      </span>
+
+      <span class="category-arrow">↗</span>
     </button>
 
   </div>
 </nav>
 
 <main class="catalog-wrap" id="catalog">
-
   <div class="catalog-head">
-
     <div>
       <div class="catalog-eyebrow">
         Колекція
@@ -812,21 +822,17 @@ body{
     </div>
 
     <span id="count-label" class="count-label"></span>
-
   </div>
 
   <div id="product-grid"></div>
-
 </main>
 
 <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
-
   <div id="cart-overlay" class="modal-overlay absolute inset-0"></div>
 
   <aside class="absolute right-0 top-0 h-full w-full max-w-md bg-[#fbf8ec] shadow-2xl flex flex-col">
 
     <div class="flex items-center justify-between p-5 border-b border-[#dfd5ca]">
-
       <h2 class="font-display text-2xl font-bold">
         Ваш кошик
       </h2>
@@ -834,7 +840,6 @@ body{
       <button id="cart-close">
         <i data-lucide="x"></i>
       </button>
-
     </div>
 
     <div
@@ -862,7 +867,6 @@ body{
       </button>
 
     </div>
-
   </aside>
 </div>
 
@@ -998,496 +1002,511 @@ const GOOGLE_SCRIPT_URL =
 const catalog = {
 
   "peonies":[
-
     {
       name:"Півонія Bartzella",
-      qty:"5 шт",
+      price:850,
       img:"https://commons.wikimedia.org/wiki/Special:FilePath/Paeonia%20%27Bartzella%27.JPG"
     },
-
     {
       name:"Півонія Coral Sunset",
-      qty:"5 шт",
+      price:550,
       img:"https://commons.wikimedia.org/wiki/Special:FilePath/Paeonia%20%27Coral%20Sunset%27.jpg"
     },
-
     {
       name:"Півонія Duchesse de Nemours",
-      qty:"5 шт",
+      price:500,
       img:"https://raiflora.com.ua/image/cache/catalog/pivoniyi/zriz/duchesse-de-nemours/pivonia-duchesse-de-nemours-1280.webp"
     },
-
     {
       name:"Півонія Red Charm",
-      qty:"5 шт",
+      price:650,
       img:"https://commons.wikimedia.org/wiki/Special:FilePath/Paeonia%20%27Red%20Charm%27.jpg"
     },
-
     {
       name:"Півонія Sarah Bernhardt",
-      qty:"5 шт",
+      price:500,
       img:"https://ysn.in.ua/image/cache/catalog/2021/1753-600x548.jpg"
     }
-
   ],
 
   "chrysanthemums":[
-
     {
       name:"15. Mefisto Purple",
       qty:"5 шт",
       img:"https://floritec.eu/fileadmin/user_upload/Romance_Purple_-_Bloem_HD.jpg"
     },
-
     {
       name:"296. Padre Pink",
       qty:"3 шт",
       img:"https://rozsada.com.ua/pub/img/products/m/296_1768472198.jpg?v=20200528"
     },
-
     {
       name:"307. Arluno Purple",
       qty:"3 шт",
       img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBTt5wppiu8JrHppc-E27pJ8mqeGlUh0kwc3D_MTu5TcOWFBwq1qk_Msg0&s=10"
     },
-
     {
       name:"324. Світанок Pink & White",
       qty:"3 шт",
       img:"https://rozsada.com.ua/pub/img/products/m/328_1556389228.jpg?v=20200528"
     },
-
     {
       name:"327. Світанок Bronze",
       qty:"5 шт",
       img:"https://yaskravaklumba.com.ua/image/cache/catalog/mnogoletniki/hrizantema/gigi-orange-2-500x500.jpg"
     },
-
     {
       name:"328. Світанок Pink",
       qty:"5 шт",
       img:"https://rozsada.com.ua/pub/img/products/m/331_1741002901.jpg?v=20200528"
     },
-
     {
       name:"331. Світанок Light Pink",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_47445/7489a8.jpg"
     },
-
     {
       name:"528. Sunbeam Jolly Dark Bronze",
       qty:"3 шт",
       img:"https://img3.procvetok.com/23/22/23221f260edd0b3c499816185e3d1c08.jpg"
     },
-
     {
       name:"532. Goal Yellow",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_47355/0a8b0b.jpg"
     },
-
     {
       name:"753. Sunbeam Lucky Purple",
       qty:"5 шт",
       img:"https://rozsada.com.ua/pub/img/products/m/753_1620804933.jpg?v=20200528"
     },
-
     {
       name:"830. Zsa Zsa Red",
       qty:"3 шт",
       img:"https://rozsada.com.ua/pub/img/products/m/830_1637788958.jpg?v=20200528"
     },
-
     {
       name:"893. Milkshake Papaya",
       qty:"5 шт",
       img:"https://info.ballseed.com/dispthumb.aspx?imgsize=Display&imageid=367341"
     },
-
     {
       name:"1065. Radiant ray",
       qty:"5 шт",
       img:"https://rozsada.com.ua/pub/img/products/m/1065_1758621076.jpg?v=20200528"
     },
-
     {
       name:"1066. Radiant Fanfan Deep",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_47352/15ed33.jpg"
     },
-
     {
       name:"1067. Radiant Light",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_47353/895d89.jpg"
     },
-
     {
       name:"1094. Salto Violet Blanc",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_49482/d77ca1.jpg"
     },
-
     {
       name:"1095. Ciotat Red Gold",
       qty:"5 шт",
       img:"https://images.zakupka.com/i3/firms/27/29/29516/hrizantema-ciotat-red-gold-koreyska_92cafcf5ea9a8d2_500x500_1.webp.jpg"
     },
-
     {
       name:"1175. Buzz Purple",
       qty:"3 шт",
       img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGzmQqIhMXIrbP8KKX5X464H0OT7sQVu3DD3vrq7jJ-mkJE4lIItyk4tAj&s=10"
     },
-
     {
       name:"1177. Sunbeam Flair Pink",
       qty:"5 шт",
       img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ--7qq3YN8mJfmHXbS8_TemiCgir-CbFfL2rXVQUo1pyzisK6Lhu4--Dzl&s=10"
     },
-
     {
       name:"1178. Picto Violet Blanc",
       qty:"5 шт",
       img:"https://cdn.create.vista.com/api/media/small/188237166/stock-photo-purple-chrysanthemum-flower-closeup"
     },
-
     {
       name:"1225. AleXia Purple",
       qty:"3 шт",
       img:"https://www.royalvanzanten.com/wp-content/uploads/2023/01/RVZ_multiflora_Alexia-Purple_18-082673-13_bloem_preview-1200x1600.jpg"
     },
-
     {
       name:"Fructa Raspberry",
       qty:"5 шт",
       img:"https://theplantbroker.com.au/cdn/shop/files/ChrysanthemumMilkshakeRaspberry.jpg?v=1745021498&width=990"
     },
-
     {
       name:"Avalon Cream",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_40107/0980b6.jpg"
     },
-
     {
       name:"Aduro Purple",
       qty:"5 шт",
       img:"https://rozsada.com.ua/pub/img/products/m/1091_1770226642.jpg?v=20200528"
     },
-
     {
       name:"Jasoda Red",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_40122/5d208a.jpg"
     },
-
     {
       name:"Branfoutain Yellow",
       qty:"5 шт",
       img:"https://images.prom.ua/6289319765_w1280_h640_6289319765.jpg"
     },
-
     {
       name:"Latina Violet",
       qty:"5 шт",
       img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScWB6kEygIAg6BBwnlnzdPt6C1f6vvRLe44PIxJObxy5wfkMQX1fIdMmE&s=10"
     },
-
     {
       name:"Aduro Violet",
       qty:"5 шт",
       img:"https://images.prom.ua/5355148453_w300_h300_hrizantema-multiflora-aduro.jpg"
     },
-
     {
       name:"Jade Green",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/cache/Products/Product_images_45074/7eae60_w508.jpg"
     },
-
     {
       name:"Ксения",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/cache/Products/Product_images_40912/a8c390_w508.jpg"
     },
-
     {
       name:"Jacoda Purple",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_40121/7e8cdb.jpg"
     },
-
     {
       name:"Burma Yellow",
       qty:"5 шт",
       img:"https://rozsada.com.ua/pub/img/products/m/413_1623828960.jpg?v=20200528"
     },
-
     {
       name:"Diva Jaune",
       qty:"5 шт",
       img:"https://www.vitroflora.pl/img/produkty/rosliny/_big/chryzantemy_daybreak_21240_1.jpg"
     },
-
     {
       name:"Burma White",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_47679/814cce.jpg"
     },
-
     {
       name:"Burma Rose",
       qty:"5 шт",
       img:"https://cdn.pixabay.com/photo/2022/12/07/14/30/chrysanthemum-7641350_640.jpg"
     },
-
     {
       name:"Diva Blanche",
       qty:"5 шт",
       img:"https://botsad.by/wp-content/uploads/2018/11/Chrysanthemum_Belyi_Shar_3.jpg"
     },
-
     {
       name:"Diva Rose",
       qty:"5 шт",
       img:"https://img3.procvetok.com/crop/w500h500/f7/b2/f7b2b8a0ea4b15c50d2fa4dc15900570.jpg"
     },
-
     {
       name:"Loya Ivory",
       qty:"5 шт",
       img:"https://www.vitroflora.pl/img/produkty/rosliny/_346X346c23,24,274,274,320s2/chryzantemy_doniczkowe-drobnokwiatowe-jesienne-pozne_21698_1.jpg"
     },
-
     {
       name:"Рефлекс",
       qty:"5 шт",
       img:"https://images.prom.ua/6163409472_sadzhantsi-hrizantemi-velikokvitkovoyi.jpg"
     },
-
     {
       name:"Ditto Dark Orange",
       qty:"5 шт",
       img:"https://rozsada.com.ua/pub/img/products/m/1060_1715241540.jpg?v=20200528"
     },
-
     {
       name:"Ditto Yellow",
       qty:"5 шт",
       img:"https://agrozoolend.com.ua/files/products/znimok-ekrana_30-5-2026_141828_dobrodar.ua.800x800.jpg"
     },
-
     {
       name:"Ditto Dark Pink",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_45214/cbb1e9.jpg"
     },
-
     {
       name:"Ditto Pink",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_45333/4996dd.jpg"
     },
-
     {
       name:"Branfoutain Salmon",
       qty:"5 шт",
       img:"https://images.prom.ua/6745183501_w1280_h640_6745183501.jpg"
     },
-
     {
       name:"Houma Orange",
       qty:"5 шт",
       img:"https://img3.procvetok.com/42/98/4298dcee479d5a468cae2e1c63ce3f68.png"
     },
-
     {
       name:"Staviski Purple",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_42708/0d9440.jpeg"
     },
-
     {
       name:"Staviski Yellow",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_40781/cd671f.jpg"
     },
-
     {
       name:"Staviski White",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_40132/d94331.jpg"
     },
-
     {
       name:"Staviski Red",
       qty:"5 шт",
       img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpvGiPYVPh7lxingYlqLy6n9VdC_Nb9XWnt_Kj5S2PDIgqlqLF4ZruIFY&s=10"
     },
-
     {
       name:"Астроид",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_40902/b70de5.jpg"
     },
-
     {
       name:"Сальто Віолет",
       qty:"5 шт",
       img:"https://megasad.net/images/15/khrizantema_salto_volet_salto_violet_zakritiy_korn_r9-90619893620411.jpg"
     },
-
     {
       name:"Конако Голд",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_40116/827ab4.jpg"
     },
-
     {
       name:"Лівері Пінк",
       qty:"5 шт",
       img:"https://dobrodar.ua/uploads/files/Products/Product_images_47390/ec5228.jpg"
     },
-
-    {
-      name:"Дітто Пінк",
-      qty:"5 шт",
-      img:"https://dobrodar.ua/uploads/files/Products/Product_images_45333/4996dd.jpg"
-    },
-
     {
       name:"Прайд Пінк",
       qty:"5 шт",
       img:"https://images.prom.ua/4572044438_w640_h640_4572044438.jpg"
     },
-
     {
       name:"Латина",
       qty:"5 шт",
       img:"https://cvetochki-tomsk.ru/images/detailed/15/buket-iz-9-odnogolovyh-hrizantem-lamira-v-oformlenii__5_.jpg"
     },
-
     {
       name:"Фрукта",
       qty:"5 шт",
       img:"https://dacha-mart.com.ua/image/cache/catalog/inzhir/1650402039_2-vsegda-pomnim-com-p-salmon-khrizantema-foto-2-400x400.jpg"
     }
-
   ],
 
   "seedling-sets":[
-
     {
       name:"Мікс розсади хризантем",
       qty:"5 або 10 шт",
       img:"https://ogogo.if.ua/wp-content/uploads/2026/02/Firmovyj-shablon-bez-nazvy-kopiya.jpg",
       description:"Набір різних саджанців хризантем у стаканчиках. Сорти обираються випадково — ви точно отримаєте хризантеми, але який саме сорт приїде, буде сюрпризом."
     }
+  ],
 
+  "dried-compositions":[
+    {
+      name:"Композиція із сухоцвітів №1",
+      price:950,
+      img:"https://github.com/wxctt/images-.gitkeep/blob/main/composition-1.jpg?raw=true"
+    },
+    {
+      name:"Композиція із сухоцвітів №2",
+      price:950,
+      img:"https://github.com/wxctt/images-.gitkeep/blob/main/composition-2.jpg?raw=true"
+    },
+    {
+      name:"Композиція із сухоцвітів №3",
+      price:950,
+      img:"https://github.com/wxctt/images-.gitkeep/blob/main/composition-3.jpg?raw=true"
+    },
+    {
+      name:"Композиція із сухоцвітів №4",
+      price:950,
+      img:"https://github.com/wxctt/images-.gitkeep/blob/main/composition-4.jpg?raw=true"
+    },
+    {
+      name:"Композиція із сухоцвітів №5",
+      price:950,
+      img:"https://github.com/wxctt/images-.gitkeep/blob/main/composition-5.jpg?raw=true"
+    },
+    {
+      name:"Композиція із сухоцвітів №6",
+      price:950,
+      img:"https://github.com/wxctt/images-.gitkeep/blob/main/composition-7.jpg?raw=true"
+    }
   ]
+};
 
+const categoryImages = {
+  "dried-compositions":""
 };
 
 const catNames = {
   "peonies":"Півонії",
   "chrysanthemums":"Хризантеми",
-  "seedling-sets":"Набори розсади"
+  "seedling-sets":"Набори розсади",
+  "dried-compositions":"Композиції із сухоцвітів"
 };
 
 let currentCat = "peonies";
 let cart = [];
 
-const grid =
-  document.getElementById("product-grid");
-
-const cartDrawer =
-  document.getElementById("cart-drawer");
-
-const cartItemsEl =
-  document.getElementById("cart-items");
-
-const cartEmpty =
-  document.getElementById("cart-empty");
-
-const cartBadge =
-  document.getElementById("cart-badge");
-
-const cartTotal =
-  document.getElementById("cart-total");
-
-const cartTotalValue =
-  document.getElementById("cart-total-value");
-
-const checkoutModal =
-  document.getElementById("checkout-modal");
-
-const successToast =
-  document.getElementById("success-toast");
+const grid = document.getElementById("product-grid");
+const cartDrawer = document.getElementById("cart-drawer");
+const cartItemsEl = document.getElementById("cart-items");
+const cartEmpty = document.getElementById("cart-empty");
+const cartBadge = document.getElementById("cart-badge");
+const cartTotal = document.getElementById("cart-total");
+const cartTotalValue = document.getElementById("cart-total-value");
+const checkoutModal = document.getElementById("checkout-modal");
+const successToast = document.getElementById("success-toast");
 
 function esc(v){
-  return String(v).replace(
-    /[&<>"']/g,
-    c => ({
+  return String(v).replace(/[&<>"']/g,function(c){
+    return {
       "&":"&amp;",
       "<":"&lt;",
       ">":"&gt;",
       '"':"&quot;",
-      "'":"&#039;"
-    })[c]
-  );
+      "'":"&#39;"
+    }[c];
+  });
 }
 
 function money(value){
   return value.toLocaleString("uk-UA") + " грн";
 }
 
+function photoHTML(product){
+  if(product.img){
+    return `
+      <img
+        src="${esc(product.img)}"
+        alt="${esc(product.name)}"
+        loading="lazy"
+        onerror="this.parentElement.innerHTML='<div class=&quot;photo-missing&quot;>Фото сорту буде додано</div>'">
+    `;
+  }
+
+  return `
+    <div class="photo-missing">
+      Фото сорту буде додано
+    </div>
+  `;
+}
+
 function renderProducts(){
 
-  const products =
-    catalog[currentCat];
+  const products = catalog[currentCat];
 
-  document
-    .getElementById("section-title")
-    .textContent =
+  document.getElementById("section-title").textContent =
     catNames[currentCat];
 
-  document
-    .getElementById("count-label")
-    .textContent =
-    currentCat === "seedling-sets"
-      ? "1 набір"
-      : products.length + " сортів";
-
   grid.innerHTML = "";
+
+  if(currentCat === "peonies"){
+
+    products.forEach(function(p){
+
+      const card = document.createElement("article");
+
+      card.className = "product-card peony-card";
+
+      card.innerHTML = `
+        <div class="product-img">
+          ${photoHTML(p)}
+        </div>
+
+        <div class="product-info">
+
+          <div class="product-name">
+            ${esc(p.name)}
+          </div>
+
+          <button
+            class="price-btn"
+            data-name="${esc(p.name)}"
+            data-size="Півонія"
+            data-price="${p.price}">
+            <strong>${money(p.price)}</strong>
+          </button>
+
+        </div>
+      `;
+
+      grid.appendChild(card);
+    });
+
+    return;
+  }
+
+  if(currentCat === "dried-compositions"){
+
+    products.forEach(function(p){
+
+      const card = document.createElement("article");
+
+      card.className = "product-card dried-card";
+
+      card.innerHTML = `
+        <div class="product-img">
+          ${photoHTML(p)}
+        </div>
+
+        <div class="product-info">
+
+          <div class="product-name">
+            ${esc(p.name)}
+          </div>
+
+          <button
+            class="price-btn"
+            data-name="${esc(p.name)}"
+            data-size="Композиція із сухоцвітів"
+            data-price="${p.price}">
+            <strong>${money(p.price)}</strong>
+          </button>
+
+        </div>
+      `;
+
+      grid.appendChild(card);
+    });
+
+    return;
+  }
 
   if(currentCat === "seedling-sets"){
 
     const p = products[0];
 
-    const wrapper =
-      document.createElement("div");
+    const wrapper = document.createElement("div");
 
-    wrapper.className =
-      "single-product-wrap";
+    wrapper.className = "single-product-wrap";
 
     wrapper.innerHTML = `
       <article class="single-product-card">
 
         <div class="product-img">
-          ${
-            p.img
-            ?
-            `<img
-              src="${esc(p.img)}"
-              alt="${esc(p.name)}"
-              onerror="this.parentElement.innerHTML='<div class=&quot;photo-missing&quot;>Фото набору буде додано</div>'">`
-            :
-            `<div class="photo-missing">
-              Фото набору буде додано
-            </div>`
-          }
+          ${photoHTML(p)}
         </div>
 
         <div class="product-info">
@@ -1507,16 +1526,11 @@ function renderProducts(){
               data-name="${esc(p.name)}"
               data-size="Набір 5 шт"
               data-price="250">
-
               <span>
                 Набір
                 <strong>5 шт</strong>
               </span>
-
-              <strong>
-                250 грн
-              </strong>
-
+              <strong>250 грн</strong>
             </button>
 
             <button
@@ -1524,22 +1538,15 @@ function renderProducts(){
               data-name="${esc(p.name)}"
               data-size="Набір 10 шт"
               data-price="500">
-
               <span>
                 Набір
                 <strong>10 шт</strong>
               </span>
-
-              <strong>
-                500 грн
-              </strong>
-
+              <strong>500 грн</strong>
             </button>
 
           </div>
-
         </div>
-
       </article>
     `;
 
@@ -1548,32 +1555,15 @@ function renderProducts(){
     return;
   }
 
-  products.forEach(p => {
+  products.forEach(function(p){
 
-    const card =
-      document.createElement("article");
+    const card = document.createElement("article");
 
-    card.className =
-      "product-card";
+    card.className = "product-card";
 
     card.innerHTML = `
-
       <div class="product-img">
-
-        ${
-          p.img
-          ?
-          `<img
-            src="${esc(p.img)}"
-            alt="${esc(p.name)}"
-            loading="lazy"
-            onerror="this.parentElement.innerHTML='<div class=&quot;photo-missing&quot;>Фото сорту буде додано</div>'">`
-          :
-          `<div class="photo-missing">
-            Фото сорту буде додано
-          </div>`
-        }
-
+        ${photoHTML(p)}
       </div>
 
       <div class="product-info">
@@ -1593,10 +1583,8 @@ function renderProducts(){
             data-name="${esc(p.name)}"
             data-size="Середній"
             data-price="150">
-
             Середній
             <strong>150 грн</strong>
-
           </button>
 
           <button
@@ -1604,155 +1592,107 @@ function renderProducts(){
             data-name="${esc(p.name)}"
             data-size="Великий"
             data-price="250">
-
             Великий
             <strong>250 грн</strong>
-
           </button>
 
         </div>
-
       </div>
     `;
 
     grid.appendChild(card);
-
   });
-
 }
 
 document
-  .querySelectorAll("#cat-row button")
-  .forEach(button => {
+.querySelectorAll("#cat-row button")
+.forEach(function(button){
 
-    button.addEventListener("click", () => {
+  button.addEventListener("click",function(){
 
-      document
-        .querySelectorAll("#cat-row button")
-        .forEach(x =>
-          x.classList.remove("active")
-        );
-
-      button.classList.add("active");
-
-      currentCat =
-        button.dataset.cat;
-
-      renderProducts();
-
-      document
-        .getElementById("catalog")
-        .scrollIntoView({
-          behavior:"smooth",
-          block:"start"
-        });
-
+    document
+    .querySelectorAll("#cat-row button")
+    .forEach(function(x){
+      x.classList.remove("active");
     });
 
+    button.classList.add("active");
+
+    currentCat = button.dataset.cat;
+
+    renderProducts();
+
+    document
+    .getElementById("catalog")
+    .scrollIntoView({
+      behavior:"smooth",
+      block:"start"
+    });
   });
+});
 
-grid.addEventListener("click", e => {
+grid.addEventListener("click",function(e){
 
-  const button =
-    e.target.closest(".price-btn");
+  const button = e.target.closest(".price-btn");
 
   if(!button) return;
 
-  const name =
-    button.dataset.name;
+  const name = button.dataset.name;
+  const size = button.dataset.size;
+  const price = Number(button.dataset.price);
 
-  const size =
-    button.dataset.size;
-
-  const price =
-    Number(button.dataset.price);
-
-  const existing =
-    cart.find(
-      x =>
-        x.name === name &&
-        x.size === size
-    );
+  const existing = cart.find(function(x){
+    return x.name === name && x.size === size;
+  });
 
   if(existing){
-
     existing.qty++;
-
   }else{
-
     cart.push({
       name:name,
       size:size,
       price:price,
       qty:1
     });
-
   }
 
   updateBadge();
 
-  button.innerHTML =
-    "Додано ✓";
+  const originalHTML = button.innerHTML;
 
-  setTimeout(() => {
+  button.innerHTML = "Додано ✓";
 
-    if(currentCat === "seedling-sets"){
-
-      button.innerHTML =
-        size === "Набір 5 шт"
-          ? "<span>Набір 5 шт</span><strong>250 грн</strong>"
-          : "<span>Набір 10 шт</span><strong>500 грн</strong>";
-
-    }else{
-
-      button.innerHTML =
-        size === "Середній"
-          ? "Середній <strong>150 грн</strong>"
-          : "Великий <strong>250 грн</strong>";
-
-    }
-
+  setTimeout(function(){
+    button.innerHTML = originalHTML;
   },700);
-
 });
 
 function getCartTotal(){
 
-  return cart.reduce(
-    (sum,item) =>
-      sum + item.price * item.qty,
-    0
-  );
-
+  return cart.reduce(function(sum,item){
+    return sum + item.price * item.qty;
+  },0);
 }
 
 function getCartQuantity(){
 
-  return cart.reduce(
-    (sum,item) =>
-      sum + item.qty,
-    0
-  );
-
+  return cart.reduce(function(sum,item){
+    return sum + item.qty;
+  },0);
 }
 
 function updateBadge(){
 
-  const count =
-    cart.reduce(
-      (sum,item) =>
-        sum + item.qty,
-      0
-    );
+  const count = cart.reduce(function(sum,item){
+    return sum + item.qty;
+  },0);
 
-  cartBadge.textContent =
-    count;
+  cartBadge.textContent = count;
 
   cartBadge.classList.toggle(
     "hidden",
     !count
   );
-
 }
 
 function renderCart(){
@@ -1761,38 +1701,25 @@ function renderCart(){
 
     cartItemsEl.innerHTML = "";
 
-    cartItemsEl.classList.add(
-      "hidden"
-    );
+    cartItemsEl.classList.add("hidden");
 
-    cartEmpty.classList.remove(
-      "hidden"
-    );
+    cartEmpty.classList.remove("hidden");
 
-    cartTotal.classList.add(
-      "hidden"
-    );
+    cartTotal.classList.add("hidden");
 
     return;
   }
 
-  cartItemsEl.classList.remove(
-    "hidden"
-  );
+  cartItemsEl.classList.remove("hidden");
 
-  cartEmpty.classList.add(
-    "hidden"
-  );
+  cartEmpty.classList.add("hidden");
 
-  cartTotal.classList.remove(
-    "hidden"
-  );
+  cartTotal.classList.remove("hidden");
 
-  cartItemsEl.innerHTML =
-    cart.map((item,index) => `
+  cartItemsEl.innerHTML = cart.map(function(item,index){
 
-      <div
-        class="bg-white border border-[#dfd5ca] rounded-xl p-3">
+    return `
+      <div class="bg-white border border-[#dfd5ca] rounded-xl p-3">
 
         <div class="flex items-start justify-between gap-3">
 
@@ -1857,131 +1784,100 @@ function renderCart(){
         </div>
 
       </div>
+    `;
 
-    `).join("");
+  }).join("");
 
-  cartTotalValue.textContent =
-    money(getCartTotal());
+  cartTotalValue.textContent = money(getCartTotal());
 
   lucide.createIcons();
-
 }
 
-cartItemsEl.addEventListener(
-  "click",
-  e => {
+cartItemsEl.addEventListener("click",function(e){
 
-    const button =
-      e.target.closest("[data-i]");
+  const button = e.target.closest("[data-i]");
 
-    if(!button) return;
+  if(!button) return;
 
-    const index =
-      Number(button.dataset.i);
+  const index = Number(button.dataset.i);
+  const direction = button.dataset.d;
 
-    const direction =
-      button.dataset.d;
+  if(direction === "+"){
 
-    if(direction === "+"){
+    cart[index].qty++;
 
-      cart[index].qty++;
+  }else if(direction === "-"){
 
-    }else if(direction === "-"){
+    cart[index].qty--;
 
-      cart[index].qty--;
-
-      if(cart[index].qty <= 0){
-        cart.splice(index,1);
-      }
-
-    }else if(direction === "del"){
-
+    if(cart[index].qty <= 0){
       cart.splice(index,1);
-
     }
 
-    updateBadge();
-    renderCart();
+  }else if(direction === "del"){
 
+    cart.splice(index,1);
   }
-);
+
+  updateBadge();
+  renderCart();
+});
 
 document
-  .getElementById("cart-toggle")
-  .onclick = () => {
+.getElementById("cart-toggle")
+.onclick = function(){
 
-    cartDrawer.classList.remove(
-      "hidden"
-    );
+  cartDrawer.classList.remove("hidden");
 
-    renderCart();
-
-  };
+  renderCart();
+};
 
 document
-  .getElementById("cart-close")
-  .onclick = () => {
+.getElementById("cart-close")
+.onclick = function(){
 
-    cartDrawer.classList.add(
-      "hidden"
-    );
-
-  };
+  cartDrawer.classList.add("hidden");
+};
 
 document
-  .getElementById("cart-overlay")
-  .onclick = () => {
+.getElementById("cart-overlay")
+.onclick = function(){
 
-    cartDrawer.classList.add(
-      "hidden"
-    );
-
-  };
+  cartDrawer.classList.add("hidden");
+};
 
 document
-  .getElementById("checkout-btn")
-  .onclick = () => {
+.getElementById("checkout-btn")
+.onclick = function(){
 
-    if(!cart.length) return;
+  if(!cart.length) return;
 
-    cartDrawer.classList.add(
-      "hidden"
-    );
+  cartDrawer.classList.add("hidden");
 
-    checkoutModal.classList.remove(
-      "hidden"
-    );
+  checkoutModal.classList.remove("hidden");
 
-    const total =
-      getCartTotal();
+  const total = getCartTotal();
+  const totalQuantity = getCartQuantity();
 
-    const totalQuantity =
-      getCartQuantity();
+  document
+  .getElementById("order-summary")
+  .innerHTML =
+    "<strong>Ваше замовлення:</strong>" +
+    "<ul class='mt-2 space-y-2'>" +
 
-    document
-      .getElementById("order-summary")
-      .innerHTML =
+    cart.map(function(item){
 
-      "<strong>Ваше замовлення:</strong>" +
-
-      "<ul class='mt-2 space-y-2'>" +
-
-      cart.map(item => `
-
+      return `
         <li class="flex justify-between gap-3">
 
           <span>
-
             ${esc(item.name)}
             × ${item.qty}
 
             <small
               style="display:block;color:#d55367">
-
               ${esc(item.size)}
-
             </small>
-
           </span>
 
           <strong>
@@ -1989,12 +1885,14 @@ document
           </strong>
 
         </li>
+      `;
 
-      `).join("") +
+    }).join("") +
 
-      "</ul>" +
+    "</ul>" +
 
-      `<div class="mt-3 pt-3 border-t border-[#dfd5ca] flex justify-between gap-3">
+    `
+      <div class="mt-3 pt-3 border-t border-[#dfd5ca] flex justify-between gap-3">
 
         <span>
           Всього товарів:
@@ -2004,9 +1902,11 @@ document
           ${totalQuantity} шт.
         </strong>
 
-      </div>` +
+      </div>
+    ` +
 
-      `<div class="order-total">
+    `
+      <div class="order-total">
 
         <span>
           Разом:
@@ -2016,29 +1916,23 @@ document
           ${money(total)}
         </span>
 
-      </div>`;
-
-  };
-
-document
-  .getElementById("checkout-close")
-  .onclick = () => {
-
-    checkoutModal.classList.add(
-      "hidden"
-    );
-
-  };
+      </div>
+    `;
+};
 
 document
-  .getElementById("checkout-overlay")
-  .onclick = () => {
+.getElementById("checkout-close")
+.onclick = function(){
 
-    checkoutModal.classList.add(
-      "hidden"
-    );
+  checkoutModal.classList.add("hidden");
+};
 
-  };
+document
+.getElementById("checkout-overlay")
+.onclick = function(){
+
+  checkoutModal.classList.add("hidden");
+};
 
 const nameInput =
   document.getElementById("cust-name");
@@ -2066,235 +1960,204 @@ const errPost =
 
 function validName(v){
 
-  return /^[a-zA-Zа-яА-ЯіІїЇєЄґҐ'ʼ\s-]{2,}$/
-    .test(v.trim());
-
+  return /^[a-zA-Zа-яА-ЯіІїЇєЄґҐ'ʼ\s-]{2,}$/.test(
+    v.trim()
+  );
 }
 
 function validPhone(v){
 
-  return /^\+380\d{9}$/
-    .test(
-      v.replace(/[\s()-]/g,"")
-    );
-
+  return /^\+380\d{9}$/.test(
+    v.replace(/[\s()-]/g,"")
+  );
 }
 
 function validRequired(v){
 
   return v.trim().length >= 2;
-
 }
 
-nameInput.oninput = () => {
+nameInput.oninput = function(){
 
   errName.classList.remove("show");
 
-  nameInput.classList.remove(
-    "input-error"
-  );
-
+  nameInput.classList.remove("input-error");
 };
 
-phoneInput.oninput = () => {
+phoneInput.oninput = function(){
 
   errPhone.classList.remove("show");
 
-  phoneInput.classList.remove(
-    "input-error"
-  );
-
+  phoneInput.classList.remove("input-error");
 };
 
-cityInput.oninput = () => {
+cityInput.oninput = function(){
 
   errCity.classList.remove("show");
 
-  cityInput.classList.remove(
-    "input-error"
-  );
-
+  cityInput.classList.remove("input-error");
 };
 
-postInput.oninput = () => {
+postInput.oninput = function(){
 
   errPost.classList.remove("show");
 
-  postInput.classList.remove(
-    "input-error"
-  );
-
+  postInput.classList.remove("input-error");
 };
 
 document
-  .getElementById("order-form")
-  .onsubmit = e => {
+.getElementById("order-form")
+.onsubmit = function(e){
 
-    e.preventDefault();
+  e.preventDefault();
 
-    const name =
-      nameInput.value.trim();
+  const name =
+    nameInput.value.trim();
 
-    const phone =
-      phoneInput.value.trim();
+  const phone =
+    phoneInput.value.trim();
 
-    const city =
-      cityInput.value.trim();
+  const city =
+    cityInput.value.trim();
 
-    const post =
-      postInput.value.trim();
+  const post =
+    postInput.value.trim();
 
-    const notes =
-      document
-        .getElementById("cust-notes")
-        .value.trim();
+  const notes =
+    document
+    .getElementById("cust-notes")
+    .value.trim();
 
-    let ok = true;
+  let ok = true;
 
-    if(!validName(name)){
+  if(!validName(name)){
 
-      errName.classList.add("show");
+    errName.classList.add("show");
 
-      nameInput.classList.add(
-        "input-error"
-      );
+    nameInput.classList.add("input-error");
 
-      ok = false;
+    ok = false;
+  }
 
-    }
+  if(!validPhone(phone)){
 
-    if(!validPhone(phone)){
+    errPhone.classList.add("show");
 
-      errPhone.classList.add("show");
+    phoneInput.classList.add("input-error");
 
-      phoneInput.classList.add(
-        "input-error"
-      );
+    ok = false;
+  }
 
-      ok = false;
+  if(!validRequired(city)){
 
-    }
+    errCity.classList.add("show");
 
-    if(!validRequired(city)){
+    cityInput.classList.add("input-error");
 
-      errCity.classList.add("show");
+    ok = false;
+  }
 
-      cityInput.classList.add(
-        "input-error"
-      );
+  if(!validRequired(post)){
 
-      ok = false;
+    errPost.classList.add("show");
 
-    }
+    postInput.classList.add("input-error");
 
-    if(!validRequired(post)){
+    ok = false;
+  }
 
-      errPost.classList.add("show");
+  if(!ok || !cart.length) return;
 
-      postInput.classList.add(
-        "input-error"
-      );
+  const btn =
+    document.getElementById("submit-order-btn");
 
-      ok = false;
+  btn.disabled = true;
 
-    }
+  btn.textContent =
+    "Надсилання...";
 
-    if(!ok || !cart.length)
-      return;
+  const payload = {
 
-    const btn =
-      document.getElementById(
-        "submit-order-btn"
-      );
+    name:name,
 
-    btn.disabled = true;
+    phone:phone,
 
-    btn.textContent =
-      "Надсилання...";
+    city:city,
 
-    const payload = {
+    post:post,
 
-      name:name,
+    notes:notes || "Немає",
 
-      phone:phone,
+    total:getCartTotal(),
 
-      city:city,
+    totalQuantity:getCartQuantity(),
 
-      post:post,
+    products:cart.map(function(item){
 
-      notes:
-        notes || "Немає",
+      return {
 
-      total:
-        getCartTotal(),
+        name:item.name,
 
-      totalQuantity:
-        getCartQuantity(),
+        size:item.size,
 
-      products:
-        cart.map(item => ({
+        price:item.price,
 
-          name:item.name,
+        quantity:item.qty,
 
-          size:item.size,
+        subtotal:item.price * item.qty
 
-          price:item.price,
+      };
 
-          quantity:item.qty,
-
-          subtotal:
-            item.price * item.qty
-
-        }))
-
-    };
-
-    const url =
-      GOOGLE_SCRIPT_URL +
-      "?payload=" +
-      encodeURIComponent(
-        JSON.stringify(payload)
-      );
-
-    const img =
-      new Image();
-
-    img.src = url;
-
-    setTimeout(() => {
-
-      cart = [];
-
-      updateBadge();
-
-      checkoutModal.classList.add(
-        "hidden"
-      );
-
-      document
-        .getElementById("order-form")
-        .reset();
-
-      successToast.classList.remove(
-        "hidden"
-      );
-
-      setTimeout(() => {
-
-        successToast.classList.add(
-          "hidden"
-        );
-
-      },4000);
-
-      btn.disabled = false;
-
-      btn.textContent =
-        "Надіслати замовлення";
-
-    },1800);
+    })
 
   };
+
+  const url =
+    GOOGLE_SCRIPT_URL +
+    "?payload=" +
+    encodeURIComponent(
+      JSON.stringify(payload)
+    );
+
+  const img = new Image();
+
+  img.src = url;
+
+  setTimeout(function(){
+
+    cart = [];
+
+    updateBadge();
+
+    checkoutModal.classList.add("hidden");
+
+    document
+    .getElementById("order-form")
+    .reset();
+
+    successToast.classList.remove("hidden");
+
+    setTimeout(function(){
+
+      successToast.classList.add("hidden");
+
+    },4000);
+
+    btn.disabled = false;
+
+    btn.textContent =
+      "Надіслати замовлення";
+
+  },1800);
+};
+
+const driedCategoryImage =
+  document.getElementById("dried-category-image");
+
+if(categoryImages["dried-compositions"]){
+  driedCategoryImage.src =
+    categoryImages["dried-compositions"];
+}
 
 renderProducts();
 
